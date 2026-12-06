@@ -608,6 +608,14 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] Header/source separation, translation units, ODR and linking
 - [ ] CMake, debug/release builds and compiler flags
 - [ ] Unit tests, property tests and fuzz testing
+- [ ] Sanitizers: ASan, UBSan, TSan, MSan
+- [ ] Debugging with gdb/lldb; memory checking with valgrind
+- [ ] clang-tidy, clang-format and compiler warnings (-Wall -Wextra -Werror)
+- [ ] constexpr, consteval and compile-time computation
+- [ ] std::chrono clocks, steady_clock vs system_clock, timer overhead
+- [ ] Custom allocators, std::pmr, memory pools and arena allocation
+- [ ] Binary serialization, endianness and zero-copy parsing
+- [ ] Low-overhead logging (async, ring-buffer based)
 
 **Build**
 - [ ] A fixed-point Price type with explicit units and safe arithmetic
@@ -615,6 +623,9 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] A small reusable library with headers, source files and tests
 - [ ] A parser that consumes string_view safely
 - [ ] A resource-owning type using RAII; explain every lifetime
+- [ ] A fixed-size memory pool / arena allocator with tests under sanitizers
+- [ ] A binary message encoder/decoder with zero-copy reads
+- [ ] A low-overhead async logger
 
 ## Phase 8 — Memory, CPU and performance
 
@@ -629,6 +640,12 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] Benchmark with warm-up, repeated runs and stable inputs
 - [ ] Separate throughput, average latency and tail latency (p50/p95/p99)
 - [ ] Understand why microbenchmarks can mislead
+- [ ] Understand NUMA, huge pages and TLB misses
+- [ ] Use SIMD basics: auto-vectorisation, intrinsics, -march=native
+- [ ] Use LTO, PGO and optimisation flags (-O2/-O3/-Ofast) safely
+- [ ] Measure with rdtsc and understand its limits
+- [ ] Understand page-fault cost and memory pre-faulting (mlock)
+- [ ] Avoid hidden costs: exceptions, RTTI, iostream, dynamic_cast, std::function
 
 **Build and measure**
 - [ ] Benchmark vector vs list traversal
@@ -637,6 +654,10 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] Compare AoS and SoA for market-data records
 - [ ] Measure the impact of cache-unfriendly pointer chasing
 - [ ] Write a benchmark report with hardware, compiler, flags, workload and results
+- [ ] Measure the effect of huge pages and memory pre-faulting
+- [ ] Compare scalar vs SIMD implementations of one hot loop
+- [ ] Measure the cost of virtual dispatch vs templates/CRTP
+- [ ] Compare malloc vs pool allocator on tail latency
 
 ## Phase 9 — Concurrency and operating-system foundations
 
@@ -652,6 +673,12 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] Thread affinity and scheduling basics
 - [ ] System calls, sockets, polling and non-blocking I/O
 - [ ] TCP/UDP fundamentals and packet framing
+- [ ] select/poll/epoll and io_uring
+- [ ] Interrupts, IRQ affinity and CPU isolation (isolcpus, nohz_full)
+- [ ] Lock-free memory reclamation: hazard pointers, epoch-based reclamation
+- [ ] ABA problem and compare-and-swap loops
+- [ ] Kernel-bypass networking concepts (DPDK, Solarflare/Onload)
+- [ ] UDP multicast and sequence-number gap recovery
 
 **Build**
 - [ ] A bounded SPSC ring buffer
@@ -659,6 +686,10 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] A thread-safe queue; measure contention
 - [ ] A single-threaded and multithreaded benchmark of the same workload
 - [ ] A TCP market-data message receiver and parser
+- [ ] An epoll-based non-blocking server
+- [ ] A UDP multicast receiver with gap detection and recovery
+- [ ] An MPSC queue; compare against a mutex-based queue
+- [ ] A thread pinned to an isolated core; measure jitter before and after
 
 **Concurrency exercises — LeetCode**
 - [ ] 1114 — Print in Order
@@ -669,3 +700,72 @@ Competitive-programming problems alone will not teach you how to build low-laten
 - [ ] 1226 — The Dining Philosophers
 
 Solve these first with mutex + condition_variable. Then explore atomics/semaphores and explain the trade-offs. Do not assume a spin loop is automatically faster.
+# Part IV — Contest practice, trading systems and capstone
+
+## Phase 10 — Contest practice and rating progression
+
+**Concepts:** timed solving, problem selection, upsolving, review cycles and rating checkpoints.
+
+**Routine**
+- [ ] Join every Codeforces Div. 2 / Div. 3 / Educational round live
+- [ ] Upsolve every unsolved problem within 48 hours
+- [ ] Log each failed problem: topic, cause of failure, fix
+- [ ] Re-solve failed problems after 1 week and 1 month
+- [ ] Virtual contests: 1 per week under real time limits
+- [ ] AtCoder ABC: solve A–E live; AtCoder ARC: attempt A–C
+
+**Rating checkpoints**
+- [ ] Codeforces 1200
+- [ ] Codeforces 1400
+- [ ] Codeforces 1600
+- [ ] Codeforces 1800
+
+**Problem bank — Codeforces 1300–1900**
+- [ ] 279C — Ladder
+- [ ] 466C — Number of Ways
+- [ ] 977F — Consecutive Subsequence
+- [ ] 382C — Arithmetic Progression
+- [ ] 118D — Caesar's Legions
+- [ ] 9D — How many trees?
+
+## Phase 11 — Low-latency systems and market microstructure
+
+- [ ] Limit order book: price levels, queues, add/modify/cancel/execute
+- [ ] Matching engine rules: price-time priority, order types, TIF
+- [ ] Order lifecycle and state machine
+- [ ] Market data protocols: ITCH, FIX, SBE; binary vs text framing
+- [ ] Sequence numbers, snapshots, incremental feeds and gap recovery
+- [ ] Pre-trade risk checks: limits, fat-finger, kill switch
+- [ ] Feed handler → book builder → strategy → order gateway pipeline
+- [ ] Timestamping: hardware vs software, wire-to-wire latency
+- [ ] Replay, determinism and event sourcing for debugging
+- [ ] Latency budgeting and tail-latency analysis (p50/p99/p99.9)
+
+**Build**
+- [ ] An order book with O(1) best bid/ask and cancel by order id
+- [ ] An ITCH-style binary message parser with zero-copy reads
+- [ ] A replay tool that feeds recorded market data into the book
+- [ ] A pre-trade risk module with unit tests
+- [ ] A latency histogram recorder (HdrHistogram-style)
+
+## Phase 12 — Capstone
+
+- [ ] Integrated matching engine: feed handler, order book, risk, gateway
+- [ ] SPSC queues between pipeline stages; pinned threads
+- [ ] Deterministic replay with recorded input and golden-output tests
+- [ ] Sanitizer, fuzz and property-test coverage
+- [ ] Benchmark report: hardware, compiler, flags, workload, p50/p99/p99.9
+- [ ] Profile with perf and flamegraphs; document three optimisations with before/after numbers
+- [ ] README with architecture, invariants, build steps and results
+
+## Resources
+
+- [ ] cp-algorithms.com — algorithm reference
+- [ ] USACO Guide — topic-ordered problem lists
+- [ ] CSES Problem Set and Competitive Programmer's Handbook
+- [ ] CLRS — Introduction to Algorithms
+- [ ] Codeforces EDU — segment tree, binary search, two pointers courses
+- [ ] AtCoder Library (ACL) — reference implementations
+- [ ] Effective Modern C++ (Meyers); C++ Concurrency in Action (Williams)
+- [ ] Computer Systems: A Programmer's Perspective (CS:APP)
+- [ ] Systems Performance (Gregg)
