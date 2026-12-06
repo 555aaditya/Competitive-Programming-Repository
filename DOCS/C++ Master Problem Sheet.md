@@ -63,6 +63,25 @@
 - [ ] 36 — Valid Sudoku
 - [ ] 128 — Longest Consecutive Sequence
 
+**Competitive-programming toolkit**
+- [ ] Estimate complexity from constraints (n ≤ 1e5 → O(n log n), n ≤ 20 → O(2^n), etc.)
+- [ ] Amortized analysis: vector push_back, two pointers, monotonic stack
+- [ ] Fast I/O: sync_with_stdio(false), cin.tie(nullptr), '\n' vs endl
+- [ ] Build a reusable template: typedefs, debug macro, fast I/O
+- [ ] Overflow awareness: int vs long long, __int128, INT_MAX/LLONG_MAX
+- [ ] Stress testing: brute force + generator + checker script
+- [ ] Debug with assertions, -fsanitize=address,undefined and -D_GLIBCXX_DEBUG
+- [ ] Read problem constraints and edge cases before coding (n = 1, empty, max values)
+
+**STL fluency**
+- [ ] Iterators, ranges and erase-remove idiom
+- [ ] `<algorithm>`: sort, stable_sort, nth_element, unique, reverse, rotate, next_permutation, lower_bound, upper_bound, binary_search
+- [ ] `<numeric>`: accumulate, iota, partial_sum, gcd, lcm
+- [ ] `<bit>` and builtins: popcount, countl_zero, countr_zero, __builtin_ctz/clz
+- [ ] Containers: vector, deque, array, bitset, set, multiset, map, unordered_map, priority_queue
+- [ ] Custom hash for unordered_map; why default hashing can be hacked
+- [ ] Lambdas as comparators; structured bindings; pair/tuple comparison
+
 ## Phase 2 — Sorting, searching, prefix sums and two pointers
 
 **Concepts:** sorting, custom comparators, binary search, lower_bound/upper_bound, prefix sums, difference arrays, two pointers, sliding windows and coordinate compression.
@@ -122,6 +141,76 @@
 - [ ] 875 — Koko Eating Bananas
 - [ ] 153 — Find Minimum in Rotated Sorted Array
 - [ ] 33 — Search in Rotated Sorted Array
+
+**Additional concepts — binary search on the answer:** monotonic predicates, integer vs floating-point search, bounds and off-by-one, minimise the maximum / maximise the minimum.
+
+**Problem bank — binary search on the answer**
+- [ ] CF 760B — Frodo and pillows
+- [ ] CF 670D2 — Magic Powder - 2
+- [ ] CSES — Factory Machines (revisit with answer-search framing)
+- [ ] LC 69 — Sqrt(x)
+- [ ] LC 74 — Search a 2D Matrix
+- [ ] LC 410 — Split Array Largest Sum
+- [ ] LC 1011 — Capacity To Ship Packages Within D Days
+- [ ] LC 4 — Median of Two Sorted Arrays
+- [ ] LC 278 — First Bad Version
+
+**Additional concepts — bit manipulation:** AND/OR/XOR/shift identities, masks, set/clear/toggle/test a bit, lowbit (x & -x), popcount, subset enumeration, XOR tricks, Gray code, bitset.
+
+**Problem bank — bit manipulation**
+- [ ] CSES — Bit Strings
+- [ ] CSES — Gray Code
+- [ ] CSES — Counting Bits
+- [ ] CSES — Maximum Xor Subarray
+- [ ] CSES — Maximum Xor Subset
+- [ ] LC 136 — Single Number
+- [ ] LC 191 — Number of 1 Bits
+- [ ] LC 338 — Counting Bits
+- [ ] LC 190 — Reverse Bits
+- [ ] LC 268 — Missing Number
+- [ ] LC 371 — Sum of Two Integers
+- [ ] LC 78 — Subsets (bitmask version)
+
+**Additional concepts — number theory basics:** gcd/lcm and Euclid, divisibility, sieve of Eratosthenes, smallest-prime-factor sieve, prime factorization, divisor counting, fast exponentiation, modular inverse (Fermat, extended Euclid), Euler's totient, CRT, Miller-Rabin, matrix exponentiation, FFT/NTT.
+
+**Problem bank — number theory**
+- [ ] CF 26A — Almost Prime
+- [ ] CF 271B — Prime Matrix
+- [ ] CF 546D — Soldier and Number Game
+- [ ] CSES — Sum of Divisors
+- [ ] CSES — Divisor Analysis
+- [ ] CSES — Prime Multiples
+- [ ] CSES — Counting Coprime Pairs
+- [ ] CSES — Next Prime
+- [ ] CSES — Exponentiation II
+- [ ] CSES — Josephus Queries
+- [ ] LC 204 — Count Primes
+- [ ] LC 50 — Pow(x, n)
+- [ ] LC 172 — Factorial Trailing Zeroes
+
+**Additional concepts — randomization and hashing:** random shuffle, randomized pivots, hash collisions and anti-hash tests, probabilistic checks.
+
+**Problem bank — randomization**
+- [ ] LC 384 — Shuffle an Array
+- [ ] LC 380 — Insert Delete GetRandom O(1)
+- [ ] LC 528 — Random Pick with Weight
+
+**Additional concepts — constructive algorithms:** build a valid answer directly, invariants, parity arguments, small-case patterns, proving existence.
+
+**Problem bank — constructive (CSES)**
+- [ ] Permutations
+- [ ] Two Sets
+- [ ] Raab Game I
+- [ ] Raab Game II
+- [ ] Grid Coloring I
+- [ ] Mex Grid Construction
+- [ ] Knight Moves Grid
+
+**Additional concepts — interactive problems:** flushing output, query limits, adaptive judges, binary search with queries.
+
+**Problem bank — interactive**
+- [ ] CF 1167B — Lost Numbers
+- [ ] LC 374 — Guess Number Higher or Lower
 
 ## Phase 3 — Stacks, queues, linked lists, heaps, greedy and recursion
 
@@ -190,6 +279,16 @@
 - [ ] Prove a greedy choice with an exchange argument
 - [ ] Use recursion safely; understand stack depth and iterative alternatives
 
+**Additional concepts — monotonic deque and ordered sets:** sliding-window extrema, std::set/multiset order statistics, pb_ds ordered_set, treap basics.
+
+**Problem bank — monotonic deque and ordered sets**
+- [ ] LC 1438 — Longest Continuous Subarray With Absolute Diff ≤ Limit
+- [ ] LC 862 — Shortest Subarray with Sum at Least K
+- [ ] LC 218 — The Skyline Problem
+- [ ] LC 315 — Count of Smaller Numbers After Self
+- [ ] LC 493 — Reverse Pairs
+- [ ] LC 732 — My Calendar III
+
 # Part II — Algorithms and deeper problem solving
 
 ## Phase 4 — Trees and graph algorithms
@@ -250,6 +349,25 @@
 - [ ] 977E — Cyclic Components
 - [ ] 25D — Roads not only in Berland
 - [ ] 20C — Dijkstra?
+
+**Additional concepts — advanced graphs:** 0-1 BFS, Bellman-Ford/SPFA, Floyd-Warshall, LCA via Euler tour, centroid decomposition, Eulerian and Hamiltonian paths, bipartite matching, Hopcroft-Karp, max flow / min cut, min-cost flow, SCC (Tarjan/Kosaraju), bridges and articulation points.
+
+**Problem bank — advanced graphs**
+- [ ] CF 173B — Chamber of Secrets
+- [ ] CF 321C — Ciel the Commander
+- [ ] CF 25C — Roads in Berland
+- [ ] CF 369C — Valera and Elections
+- [ ] CSES — Planets Cycles
+- [ ] CSES — Visiting Cities
+- [ ] CSES — Graph Girth
+- [ ] CSES — Critical Cities
+- [ ] CSES — Police Chase
+- [ ] CSES — Distinct Routes
+- [ ] CSES — De Bruijn Sequence
+- [ ] CSES — Knight's Tour
+- [ ] LC 1368 — Minimum Cost to Make at Least One Valid Path in a Grid
+- [ ] LC 332 — Reconstruct Itinerary
+- [ ] LC 1192 — Critical Connections in a Network
 
 ## Phase 5 — Dynamic programming
 
@@ -320,6 +438,34 @@
 - [ ] 1143 — Longest Common Subsequence
 - [ ] 72 — Edit Distance
 - [ ] 312 — Burst Balloons
+
+**Additional concepts — advanced DP:** DP on DAGs, SOS (subset-sum) DP, broken-profile DP, divide-and-conquer optimization, convex hull trick / Li Chao tree, Knuth optimization, bracket-sequence DP.
+
+**CSES — advanced DP**
+- [ ] Empty String
+- [ ] Bracket Sequences I
+- [ ] Bracket Sequences II
+- [ ] Monster Game I
+- [ ] Monster Game II
+- [ ] Subarray Squares
+
+**Codeforces — advanced DP**
+- [ ] 189A — Cut Ribbon
+- [ ] 455A — Boredom
+- [ ] 550C — Divisibility by Eight
+- [ ] 165E — Compatible Numbers
+- [ ] 321E — Ciel and Gondolas
+
+**LeetCode — interval, bitmask, tree and digit DP**
+- [ ] 516 — Longest Palindromic Subsequence
+- [ ] 1547 — Minimum Cost to Cut a Stick
+- [ ] 698 — Partition to K Equal Sum Subsets
+- [ ] 847 — Shortest Path Visiting All Nodes
+- [ ] 943 — Find the Shortest Superstring
+- [ ] 337 — House Robber III
+- [ ] 968 — Binary Tree Cameras
+- [ ] 233 — Number of Digit One
+- [ ] 902 — Numbers At Most N Given Digit Set
 
 ## Phase 6 — Advanced data structures, strings and mathematics
 
@@ -399,6 +545,48 @@
 - [ ] 622 — Design Circular Queue
 - [ ] 641 — Design Circular Deque
 - [ ] 1206 — Design Skiplist
+
+**Additional concepts — data structures:** DSU with rollback, Mo's algorithm, sqrt decomposition, merge sort tree, persistent segment tree, treap, Li Chao tree, offline divide and conquer.
+
+**CSES — additional range queries**
+- [ ] Forest Queries II
+- [ ] Increasing Array Queries
+- [ ] Movie Festival Queries
+- [ ] Range Interval Queries
+- [ ] Subarray Sum Queries
+
+**Codeforces — data structures**
+- [ ] 295A — Greg and Array
+- [ ] 86D — Powerful array
+- [ ] 13E — Holes
+
+**LeetCode — data structures**
+- [ ] 307 — Range Sum Query - Mutable
+- [ ] 5 — Longest Palindromic Substring
+- [ ] 647 — Palindromic Substrings
+
+**Additional concepts — strings:** Manacher, Aho-Corasick, suffix array, LCP array, suffix automaton.
+
+**CSES — additional string problems**
+- [ ] Counting Patterns
+- [ ] Pattern Positions
+- [ ] Required Substring
+- [ ] Substring Order I
+- [ ] Palindrome Queries
+
+**Codeforces — strings**
+- [ ] 163E — e-Government
+
+**Additional concepts — game theory:** Sprague-Grundy theorem, Nim variants, misère games, minimax on DP states.
+
+**CSES — game theory**
+- [ ] Nim Game II
+- [ ] Another Game
+
+**LeetCode — game theory**
+- [ ] 292 — Nim Game
+- [ ] 877 — Stone Game
+- [ ] 486 — Predict the Winner
 
 # Part III — C++ fluency and low-latency engineering
 
