@@ -3,7 +3,7 @@
 **Concepts:** loops, conditionals, simulation, frequency counting, array traversal, string manipulation, sorting, pairs, vectors, maps and sets.
 
 **Problem bank — Codeforces**
-- [ ] [4A — Watermelon](https://codeforces.com/problemset/problem/4/A)
+- [x] [4A — Watermelon](https://codeforces.com/problemset/problem/4/A)
 - [ ] [71A — Way Too Long Words](https://codeforces.com/problemset/problem/71/A)
 - [ ] [231A — Team](https://codeforces.com/problemset/problem/231/A)
 - [ ] [282A — Bit++](https://codeforces.com/problemset/problem/282/A)
