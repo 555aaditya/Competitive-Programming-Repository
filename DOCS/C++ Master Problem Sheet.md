@@ -9,7 +9,7 @@
 - [x] [282A — Bit++](https://codeforces.com/problemset/problem/282/A)
 - [x] [158A — Next Round](https://codeforces.com/problemset/problem/158/A)
 - [x] [50A — Domino Piling](https://codeforces.com/problemset/problem/50/A)
-- [ ] [263A — Beautiful Matrix](https://codeforces.com/problemset/problem/263/A)
+- [x] [263A — Beautiful Matrix](https://codeforces.com/problemset/problem/263/A)
 - [ ] [112A — Petya and Strings](https://codeforces.com/problemset/problem/112/A)
 - [ ] [339A — Helpful Maths](https://codeforces.com/problemset/problem/339/A)
 - [ ] [281A — Word Capitalization](https://codeforces.com/problemset/problem/281/A)
