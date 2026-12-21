@@ -11,7 +11,7 @@
 - [x] [50A — Domino Piling](https://codeforces.com/problemset/problem/50/A)
 - [x] [263A — Beautiful Matrix](https://codeforces.com/problemset/problem/263/A)
 - [x] [112A — Petya and Strings](https://codeforces.com/problemset/problem/112/A)
-- [ ] [339A — Helpful Maths](https://codeforces.com/problemset/problem/339/A)
+- [x] [339A — Helpful Maths](https://codeforces.com/problemset/problem/339/A)
 - [ ] [281A — Word Capitalization](https://codeforces.com/problemset/problem/281/A)
 - [ ] [236A — Boy or Girl](https://codeforces.com/problemset/problem/236/A)
 - [ ] [266A — Stones on the Table](https://codeforces.com/problemset/problem/266/A)
