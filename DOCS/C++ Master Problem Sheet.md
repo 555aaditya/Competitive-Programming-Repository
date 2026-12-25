@@ -17,7 +17,7 @@
 - [x] [266A — Stones on the Table](https://codeforces.com/problemset/problem/266/A)
 - [x] [546A — Soldier and Bananas](https://codeforces.com/problemset/problem/546/A)
 - [x] [791A — Bear and Big Brother](https://codeforces.com/problemset/problem/791/A)
-- [ ] [977A — Wrong Subtraction](https://codeforces.com/problemset/problem/977/A)
+- [x] [977A — Wrong Subtraction](https://codeforces.com/problemset/problem/977/A)
 - [ ] [116A — Tram](https://codeforces.com/problemset/problem/116/A)
 - [ ] [734A — Anton and Danik](https://codeforces.com/problemset/problem/734/A)
 - [ ] [617A — Elephant](https://codeforces.com/problemset/problem/617/A)
