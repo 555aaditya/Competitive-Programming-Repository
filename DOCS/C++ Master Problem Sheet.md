@@ -21,7 +21,7 @@
 - [x] [116A — Tram](https://codeforces.com/problemset/problem/116/A)
 - [x] [734A — Anton and Danik](https://codeforces.com/problemset/problem/734/A)
 - [x] [617A — Elephant](https://codeforces.com/problemset/problem/617/A)
-- [ ] [41A — Translation](https://codeforces.com/problemset/problem/41/A)
+- [x] [41A — Translation](https://codeforces.com/problemset/problem/41/A)
 - [ ] [59A — Word](https://codeforces.com/problemset/problem/59/A)
 - [ ] [110A — Nearly Lucky Number](https://codeforces.com/problemset/problem/110/A)
 - [ ] [467A — George and Accommodation](https://codeforces.com/problemset/problem/467/A)
