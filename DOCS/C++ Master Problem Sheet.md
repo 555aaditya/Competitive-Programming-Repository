@@ -22,7 +22,7 @@
 - [x] [734A — Anton and Danik](https://codeforces.com/problemset/problem/734/A)
 - [x] [617A — Elephant](https://codeforces.com/problemset/problem/617/A)
 - [x] [41A — Translation](https://codeforces.com/problemset/problem/41/A)
-- [ ] [59A — Word](https://codeforces.com/problemset/problem/59/A)
+- [x] [59A — Word](https://codeforces.com/problemset/problem/59/A)
 - [ ] [110A — Nearly Lucky Number](https://codeforces.com/problemset/problem/110/A)
 - [ ] [467A — George and Accommodation](https://codeforces.com/problemset/problem/467/A)
 - [ ] [344A — Magnets](https://codeforces.com/problemset/problem/344/A)
