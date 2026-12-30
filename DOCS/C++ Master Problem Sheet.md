@@ -23,7 +23,7 @@
 - [x] [617A — Elephant](https://codeforces.com/problemset/problem/617/A)
 - [x] [41A — Translation](https://codeforces.com/problemset/problem/41/A)
 - [x] [59A — Word](https://codeforces.com/problemset/problem/59/A)
-- [ ] [110A — Nearly Lucky Number](https://codeforces.com/problemset/problem/110/A)
+- [x] [110A — Nearly Lucky Number](https://codeforces.com/problemset/problem/110/A)
 - [ ] [467A — George and Accommodation](https://codeforces.com/problemset/problem/467/A)
 - [ ] [344A — Magnets](https://codeforces.com/problemset/problem/344/A)
 - [ ] [200B — Drinks](https://codeforces.com/problemset/problem/200/B)
