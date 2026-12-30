@@ -27,7 +27,7 @@
 - [x] [467A — George and Accommodation](https://codeforces.com/problemset/problem/467/A)
 - [x] [344A — Magnets](https://codeforces.com/problemset/problem/344/A)
 - [x] [200B — Drinks](https://codeforces.com/problemset/problem/200/B)
-- [ ] [785A — Anton and Polyhedrons](https://codeforces.com/problemset/problem/785/A)
+- [x] [785A — Anton and Polyhedrons](https://codeforces.com/problemset/problem/785/A)
 - [ ] [1030A — In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A)
 - [ ] [268A — Games](https://codeforces.com/problemset/problem/268/A)
 - [ ] [228A — Is your horseshoe on the other hoof?](https://codeforces.com/problemset/problem/228/A)
