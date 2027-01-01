@@ -31,7 +31,7 @@
 - [x] [1030A — In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A)
 - [x] [268A — Games](https://codeforces.com/problemset/problem/268/A)
 - [x] [228A — Is your horseshoe on the other hoof?](https://codeforces.com/problemset/problem/228/A)
-- [ ] [271A — Beautiful Year](https://codeforces.com/problemset/problem/271/A)
+- [x] [271A — Beautiful Year](https://codeforces.com/problemset/problem/271/A)
 - [ ] [266B — Queue at the School](https://codeforces.com/problemset/problem/266/B)
 - [ ] [469A — I Wanna Be the Guy](https://codeforces.com/problemset/problem/469/A)
 - [ ] [677A — Vanya and Fence](https://codeforces.com/problemset/problem/677/A)
