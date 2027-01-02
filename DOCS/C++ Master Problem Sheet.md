@@ -35,7 +35,7 @@
 - [x] [266B — Queue at the School](https://codeforces.com/problemset/problem/266/B)
 - [x] [469A — I Wanna Be the Guy](https://codeforces.com/problemset/problem/469/A)
 - [x] [677A — Vanya and Fence](https://codeforces.com/problemset/problem/677/A)
-- [ ] [705A — Hulk](https://codeforces.com/problemset/problem/705/A)
+- [x] [705A — Hulk](https://codeforces.com/problemset/problem/705/A)
 - [ ] [427A — Police Recruits](https://codeforces.com/problemset/problem/427/A)
 - [ ] [136A — Presents](https://codeforces.com/problemset/problem/136/A)
 - [ ] [381A — Sereja and Dima](https://codeforces.com/problemset/problem/381/A)
