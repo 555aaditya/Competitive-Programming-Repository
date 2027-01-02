@@ -32,7 +32,7 @@
 - [x] [268A — Games](https://codeforces.com/problemset/problem/268/A)
 - [x] [228A — Is your horseshoe on the other hoof?](https://codeforces.com/problemset/problem/228/A)
 - [x] [271A — Beautiful Year](https://codeforces.com/problemset/problem/271/A)
-- [ ] [266B — Queue at the School](https://codeforces.com/problemset/problem/266/B)
+- [x] [266B — Queue at the School](https://codeforces.com/problemset/problem/266/B)
 - [ ] [469A — I Wanna Be the Guy](https://codeforces.com/problemset/problem/469/A)
 - [ ] [677A — Vanya and Fence](https://codeforces.com/problemset/problem/677/A)
 - [ ] [705A — Hulk](https://codeforces.com/problemset/problem/705/A)
