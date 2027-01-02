@@ -34,7 +34,7 @@
 - [x] [271A — Beautiful Year](https://codeforces.com/problemset/problem/271/A)
 - [x] [266B — Queue at the School](https://codeforces.com/problemset/problem/266/B)
 - [x] [469A — I Wanna Be the Guy](https://codeforces.com/problemset/problem/469/A)
-- [ ] [677A — Vanya and Fence](https://codeforces.com/problemset/problem/677/A)
+- [x] [677A — Vanya and Fence](https://codeforces.com/problemset/problem/677/A)
 - [ ] [705A — Hulk](https://codeforces.com/problemset/problem/705/A)
 - [ ] [427A — Police Recruits](https://codeforces.com/problemset/problem/427/A)
 - [ ] [136A — Presents](https://codeforces.com/problemset/problem/136/A)
